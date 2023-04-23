@@ -1,0 +1,262 @@
+
+ASSET
+https://drive.google.com/drive/folders/1CgHlzqI9XRFV2mW9lZpq9wX7YRC4aNWS
+
+LARAVEL PHP 8
+https://www.youtube.com/watch?v=tlJ4JzueAWA
+ 
+kelas prequisite
+https://buildwithangga.com/kelas/php-dasar-website-development
+https://buildwithangga.com/kelas/php-laravel-web-development
+https://buildwithangga.com/kelas/blade-templating-laravel-8
+ 
+design handoff
+https://www.youtube.com/watch?v=tlJ4JzueAWA
+https://www.youtube.com/watch?v=rgwaRPFwsq0
+https://www.youtube.com/watch?v=xWQAhhY3oeU
+https://www.youtube.com/watch?v=-HEDzGQyRdc
+https://www.youtube.com/watch?v=p7I26OShBmM
+https://www.youtube.com/watch?v=X0AJJn3Lgfs
+https://www.youtube.com/watch?v=G4SNMyIsd5w
+https://www.youtube.com/watch?v=IF36DV3FOdo
+https://www.youtube.com/watch?v=-AFthbRcDMo
+https://www.youtube.com/watch?v=vrhIyRTP8KU
+https://www.youtube.com/watch?v=iVlw9s2JFUY
+https://www.youtube.com/watch?v=AXXegxXkf9Q
+https://www.youtube.com/watch?v=ZnqS0ubcSmc
+https://www.youtube.com/watch?v=nljVUaNNd1c
+https://www.youtube.com/watch?v=Ya2aEtiJNXQ
+https://www.youtube.com/watch?v=6NLXIBYIpNE
+https://www.youtube.com/watch?v=aqhOMUFnK5o
+https://www.youtube.com/watch?v=dyu75SN_Z5Q
+https://www.youtube.com/watch?v=oHIPXbJQEsc
+https://www.youtube.com/watch?v=7IZKaqhZvHg
+https://www.youtube.com/watch?v=9I0JHKqlUoY
+https://www.youtube.com/watch?v=mCnaO2qv6_0
+https://www.youtube.com/watch?v=D2vQu8y-89g
+https://www.youtube.com/watch?v=snH13veBbuY
+https://www.youtube.com/watch?v=CNJctHQ6gXw
+https://www.youtube.com/watch?v=mW-zZRSDLCk
+https://www.youtube.com/watch?v=ACgDrpz8OuM
+https://www.youtube.com/watch?v=XfWeI5eKMz0
+https://www.youtube.com/watch?v=ZrWTc9ykPmg
+https://www.youtube.com/watch?v=lUIduiWbX98
+https://www.youtube.com/watch?v=ZlJlXVnhsUs
+https://www.youtube.com/watch?v=RFQ0LBdVKzc
+https://www.youtube.com/watch?v=y2lJiw8Cd84
+https://www.youtube.com/watch?v=v5xaD_gE-So
+https://www.youtube.com/watch?v=k73htUOdt94
+ 
+slicing checkout
+https://www.youtube.com/watch?v=T0sw5mAqfXc
+https://www.youtube.com/watch?v=84tQhvjzAc8
+ 
+slicing log
+https://www.youtube.com/watch?v=e6qXsLP0z20
+https://www.youtube.com/watch?v=KsjhkP5hjSA
+https://www.youtube.com/watch?v=cFCB0g5QCA8
+https://www.youtube.com/watch?v=x4cGUZKmHrQ
+ 
+ 
+slicing dashboa
+https://www.youtube.com/watch?v=kXp_22LyTr0
+https://www.youtube.com/watch?v=FN_0kRt0lbM
+https://youtu.be/ePzCxQWW8gE
+https://www.youtube.com/watch?v=rSWXgBmD4lA
+https://www.youtube.com/watch?v=BRz_x8HZrqM
+https://www.youtube.com/watch?v=0-u5MIiR9Dc
+https://www.youtube.com/watch?v=UfDFRGbamkY
+ 
+slcing dashb
+https://www.youtube.com/watch?v=RSawVYPfClo
+https://www.youtube.com/watch?v=ic_Asz0wKhA
+https://www.youtube.com/watch?v=32rOG7wy_uk
+https://www.youtube.com/watch?v=WLcDgEVLzIg
+https://www.youtube.com/watch?v=yinNMo4_weA
+https://www.youtube.com/watch?v=WUAlxHnX0es
+https://www.youtube.com/watch?v=ROn6EVaTrIU
+https://www.youtube.com/watch?v=4C5a_cxlBq0
+https://www.youtube.com/watch?v=RvJRQSLsSvQ
+ 
+memulai devlopment
+https://www.youtube.com/watch?v=HGATzXt8oW4
+https://www.youtube.com/watch?v=I99HQga4Nqs
+https://www.youtube.com/watch?v=B4Dm7nTNHoM
+https://www.youtube.com/watch?v=nY2Y2hNBlts
+https://www.youtube.com/watch?v=b2TETDmp-18
+ 
+ 
+konversi html
+https://www.youtube.com/watch?v=OPXBUAWq1xg
+
+
+ 
+https://www.youtube.com/watch?v=4G15mgAKZGc
+https://www.youtube.com/watch?v=yxnH19zmGJc
+https://www.youtube.com/watch?v=Z5zv-_T2P2A
+https://www.youtube.com/watch?v=7OVNMDwRvrE
+https://www.youtube.com/watch?v=PwHcT0fSfIU
+https://www.youtube.com/watch?v=Lnmdmnxk7UQ
+https://www.youtube.com/watch?v=d4vOIBhsnQ0
+https://www.youtube.com/watch?v=_u4IsZHKWCc
+https://www.youtube.com/watch?v=syRufVqIC5Y
+https://www.youtube.com/watch?v=bfmHSrWecCY
+https://www.youtube.com/watch?v=eE9egjCQbvw
+https://www.youtube.com/watch?v=2sgaRWc3kJE
+https://www.youtube.com/watch?v=G1JegPtCH3c
+https://www.youtube.com/watch?v=M9cTrIieEYw
+https://www.youtube.com/watch?v=kUzOzCgzkqM
+ 
+ 
+database aplikasi laravel
+https://www.youtube.com/watch?v=UX9ohvnkjoM
+https://www.youtube.com/watch?v=6WrA3F67yuY
+https://www.youtube.com/watch?v=66zyeMI2qUE
+https://www.youtube.com/watch?v=P3WNV8lFQ-I
+https://www.youtube.com/watch?v=_BWtnYty_6Q
+https://www.youtube.com/watch?v=IrtzCetXE08
+https://www.youtube.com/watch?v=bez7CTHrLww
+https://www.youtube.com/watch?v=9qZcfEtirSM
+ 
+ 
+update analisis sitem
+https://www.youtube.com/watch?v=6Lf6yv4bHRk
+https://www.youtube.com/watch?v=X0UbBm3Cdgc
+https://www.youtube.com/watch?v=fWwkCyM88Jg
+https://www.youtube.com/watch?v=N-_p5IUgPro
+ 
+ 
+admin area
+https://www.youtube.com/watch?v=BG1wRATJewM
+https://www.youtube.com/watch?v=rR_hvmVhQ6w
+https://www.youtube.com/watch?v=z4Qh9X_3ZvU
+https://www.youtube.com/watch?v=Akl_x4hcVo8
+https://www.youtube.com/watch?v=kxIK1qoK99w
+https://youtu.be/w14CkjnRXyk
+ 
+crud kategor
+https://www.youtube.com/watch?v=kOuzovtBX54
+https://youtu.be/-x4QbLfCA58
+https://www.youtube.com/watch?v=Tm_48E6IrDE
+https://www.youtube.com/watch?v=tRdliav_tdI
+https://youtu.be/CnYpxa9XMUM
+https://www.youtube.com/watch?v=nOwVAMdgjwM
+ 
+ 
+crud user
+https://www.youtube.com/watch?v=gYREZhOIyU4
+https://www.youtube.com/watch?v=ou0IkHWPE_Q
+https://www.youtube.com/watch?v=Pn7hJ4GASks
+https://www.youtube.com/watch?v=a8AOcBtpT1Y
+https://www.youtube.com/watch?v=Dle-W02AjoA
+https://www.youtube.com/watch?v=Inqap9hc0Ho
+https://www.youtube.com/watch?v=EH1rfZU_7nM
+ 
+ 
+crud produ
+https://www.youtube.com/watch?v=cMvbv3D2voc
+https://www.youtube.com/watch?v=LLdAhqozp1c
+https://www.youtube.com/watch?v=9fHEB-1a-2Y
+https://youtu.be/wCT8EdYdV4w
+https://www.youtube.com/watch?v=W4A2iuWoEwU
+https://www.youtube.com/watch?v=XlO9MbMo3t0
+ 
+crud galeri
+https://www.youtube.com/watch?v=qEZx_x7lIps
+https://www.youtube.com/watch?v=OqcUKtgghw8
+https://www.youtube.com/watch?v=r-nDBgu8Mfo
+https://www.youtube.com/watch?v=ZapzxIgRpeE
+https://www.youtube.com/watch?v=zNGi5l2IV94
+
+integrasi landing pag
+https://www.youtube.com/watch?v=y_CfCNYHBtU
+https://www.youtube.com/watch?v=twglk2AmDCo
+
+
+integrasi cateogry
+https://www.youtube.com/watch?v=364XGbR1dOc
+https://www.youtube.com/watch?v=9-HJCoNTkig
+
+integrasi login
+https://www.youtube.com/watch?v=97d_K_6IpzE
+https://www.youtube.com/watch?v=J8BoEEZITD0
+
+integrasi regis
+https://www.youtube.com/watch?v=wu3U4rkYeEQ
+https://www.youtube.com/watch?v=cMEaQZKU96s
+https://www.youtube.com/watch?v=v4OdrTQ4sXU
+https://www.youtube.com/watch?v=tMoFIIYdPbY
+
+integrasi modul perpage
+https://www.youtube.com/watch?v=gsOqYKlx5jE
+https://www.youtube.com/watch?v=xTLPTbTrasA
+https://www.youtube.com/watch?v=066O2spEJ_s
+
+integrasi modul cart
+https://www.youtube.com/watch?v=E378kN3AAZ4
+https://www.youtube.com/watch?v=8UADq3gWAiY
+https://www.youtube.com/watch?v=tx1JzP6JyKg
+https://www.youtube.com/watch?v=0zhPBJj5aeE
+https://www.youtube.com/watch?v=xYCIViIZcb4
+https://www.youtube.com/watch?v=dYX3LnuddeU
+
+integrasi checkou
+https://www.youtube.com/watch?v=XECehucyB3E
+https://www.youtube.com/watch?v=hgdvDpXser4
+https://www.youtube.com/watch?v=pDeXPE_T1vI
+https://www.youtube.com/watch?v=WXxRYAc_6KU
+https://www.youtube.com/watch?v=BPt5SSiReaQ
+https://www.youtube.com/watch?v=eGVJ1gqXuQ0
+https://www.youtube.com/watch?v=Wr6xjr58ZYc
+
+final integrasi
+https://www.youtube.com/watch?v=KyWaIozAuq4
+https://www.youtube.com/watch?v=r5_Li3LyTj4
+
+integrasi dashboa
+https://www.youtube.com/watch?v=YupVCO9GS6U
+https://www.youtube.com/watch?v=d2PS4zOolnI
+https://www.youtube.com/watch?v=WTsehgZdqyw
+https://www.youtube.com/watch?v=jP2bN8JEUME
+https://www.youtube.com/watch?v=I4F4BRFmg8s
+
+integrasi dashboard my product
+https://www.youtube.com/watch?v=VaYmZm8jF8M
+https://www.youtube.com/watch?v=_ZTRzFTUuq8
+https://www.youtube.com/watch?v=O5bXwfLn3uc
+https://www.youtube.com/watch?v=NEqvdkFoCT4
+
+
+integrasi dashboard setting
+https://www.youtube.com/watch?v=LvOpZbiDsJM
+https://www.youtube.com/watch?v=zA0h5jDIJx4
+https://www.youtube.com/watch?v=XL2kwWg6Ymg
+
+
+dashboard transaction
+https://www.youtube.com/watch?v=XL2kwWg6Ymg
+https://www.youtube.com/watch?v=665lzonXuGE
+https://youtu.be/xeOJ79PrBoc
+
+
+
+deploy
+https://www.youtube.com/watch?v=IYH2DymMpjs
+https://www.youtube.com/watch?v=1xABxarIzCQ
+https://www.youtube.com/watch?v=xNRo3QgEcb4
+https://youtu.be/-G0xiOx-d5M
+
+https://www.youtube.com/watch?v=HQd4s2_WQ2Y
+https://youtu.be/Ghwp4vbmU54
+https://www.youtube.com/watch?v=2iYyCKbMjCY
+https://youtu.be/9j1loclAZJM
+https://youtu.be/1Y5NofAyg1Y
+https://youtu.be/hQtkrxAYUr8
+https://youtu.be/vZsas7zg_pc
+https://www.youtube.com/watch?v=weGmcFVf5C4
+https://youtu.be/vDMY04jW5tE
+https://youtu.be/K1opDatyTAg
+https://youtu.be/teEQoWjK8JQ
+https://youtu.be/xIGDiU1PEQ0
+https://youtu.be/80jIil0MTr4
+https://youtu.be/Ku6gC8NQI2Q
